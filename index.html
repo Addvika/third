@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Button</title>
+    <style>
+        .custom-button {
+            padding: 10px 20px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div id="buttonContainer">
+        <!-- The button will be appended here by JavaScript -->
+    </div>
+
+    <script>
+        // 1. Create the button element
+        const addButton = document.createElement('button');
+
+        // 2. Set its content
+        addButton.textContent = 'Generate Alert';
+
+        // 3. Add attributes
+        addButton.id = 'alertButton';
+        addButton.className = 'custom-button';
+
+        // 4. Append the button to the DOM
+        const container = document.getElementById('buttonContainer');
+        container.appendChild(addButton);
+
+        // 5. Add an event listener
+        addButton.addEventListener('click', function() {
+            alert('Hello from the dynamically created button!');
+        });
+    </script>
+</body>
+</html>
